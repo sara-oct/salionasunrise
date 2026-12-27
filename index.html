@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Saliona Sunrise | Empowering women and girls in Malawi</title>
+<meta name="description" content="Saliona Sunrise helps girls in Nkhotakota, Malawi, stay in school with dignity and health, and helps women build their own livelihoods. See our work and support it.">
+<link rel="canonical" href="https://salionasunrise.org/">
+<meta name="theme-color" content="#526A4D">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Saliona Sunrise">
+<meta property="og:title" content="Saliona Sunrise | Empowering women and girls in Malawi"><meta property="og:description" content="Saliona Sunrise helps girls in Nkhotakota, Malawi, stay in school with dignity and health, and helps women build their own livelihoods. See our work and support it.">
+<meta property="og:url" content="https://salionasunrise.org/"><meta property="og:image" content="https://salionasunrise.org/assets/img/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+@font-face{font-family:"Bricolage Grotesque";src:url(assets/fonts/bricolage-grotesque-latin-wght-normal.woff2) format("woff2");font-weight:200 800;font-style:normal;font-display:swap}
+@font-face{font-family:"Newsreader";src:url(assets/fonts/newsreader-latin-wght-normal.woff2) format("woff2");font-weight:200 800;font-style:normal;font-display:swap}
+@font-face{font-family:"Newsreader";src:url(assets/fonts/newsreader-latin-wght-italic.woff2) format("woff2");font-weight:200 800;font-style:italic;font-display:swap}
+
+:root{--bg:#F6F1E7;--surface:#FCF9F2;--ink:#33352B;--muted:#66654F;--green:#526A4D;--orange:#B05F32;--amber:#E6B566;--line:#E2D9C3;
+--head:"Bricolage Grotesque",system-ui,sans-serif;--body:"Newsreader",Georgia,serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1F271D;--surface:#283224;--ink:#F2EEE2;--muted:#B9B8A2;--line:#3B4834;--orange:#E39A6B}}
+:root[data-theme="dark"]{--bg:#1F271D;--surface:#283224;--ink:#F2EEE2;--muted:#B9B8A2;--line:#3B4834;--orange:#E39A6B}
+html{scroll-padding-top:4.5rem;scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.15rem/1.65 var(--body)}
+h1,h2,h3{font-family:var(--head);line-height:1.1;margin:0 0 .5em;letter-spacing:-.01em}
+h2{font-size:clamp(1.8rem,4vw,2.6rem)}h3{font-size:1.3rem}
+p{margin:0 0 1em;max-width:62ch}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 1.25rem}
+section{padding:4.5rem 0}
+.btn{display:inline-block;font:700 1.05rem var(--head);background:var(--amber);color:#2A2A22;padding:.85rem 1.6rem;border-radius:999px;text-decoration:none}
+.btn.ghost{background:transparent;color:inherit;border:2px solid currentColor}
+.btn:hover{filter:brightness(1.07)}
+nav{position:fixed;top:0;left:0;right:0;z-index:10;padding-top:env(safe-area-inset-top,0px);background:rgba(70,92,66,.95);backdrop-filter:blur(6px)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:.9rem;padding-bottom:.9rem;color:#F3ECDD;font-family:var(--head);font-weight:700}
+nav a{text-decoration:none;margin-left:1.2rem;font-weight:500;font-size:1rem}
+nav a:hover{color:var(--amber)}
+.hero{position:relative;background:linear-gradient(180deg,#526A4D 0%,#8A9A6B 45%,#D9A06B 78%,#EBC27E 100%);color:#fff;padding:9rem 0 0;overflow:hidden}
+.hero h1{font-size:clamp(2.8rem,8vw,5.4rem);font-weight:800;max-width:12ch}
+.hero p{font-size:1.3rem;color:#F5EEDD}
+.hero .actions{display:flex;gap:1rem;flex-wrap:wrap;margin:1.8rem 0 0}
+.sun{position:absolute;right:max(-6rem,calc(50% - 560px));bottom:-9rem;width:min(520px,80vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#FBE9C0 0%,#E6B566 62%,#D69F4C 100%);box-shadow:0 0 120px 30px rgba(230,181,102,.45);animation:rise 2.4s ease-out both,glow 5s ease-in-out 2.4s infinite alternate}
+@keyframes rise{from{transform:translateY(55%)}to{transform:none}}
+@keyframes glow{from{box-shadow:0 0 90px 20px rgba(230,181,102,.35)}to{box-shadow:0 0 150px 50px rgba(230,181,102,.65)}}
+.hill{position:relative;display:block;width:100%;height:110px;margin-top:5rem;color:var(--bg)}
+@media (prefers-reduced-motion:reduce){.sun{animation:glow 9s ease-in-out infinite alternate}}
+.ph{border:2px dashed var(--line);border-radius:10px;min-height:200px;display:grid;place-items:center;text-align:center;padding:1rem;color:var(--muted);font:500 .95rem var(--head);background:var(--surface)}
+.note{font:500 .85rem var(--head);color:var(--orange)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.alt{background:var(--surface)}
+.dark{background:var(--green);color:#F6F1E7}
+.dark p{color:#E4E1CE}
+.issues{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-top:2rem}
+.card{background:var(--surface);border:1px solid var(--line);border-top:5px solid var(--orange);border-radius:12px;padding:1.5rem}
+.card:nth-child(2){border-top-color:var(--green)}.card:nth-child(3){border-top-color:var(--amber)}.card:nth-child(4){border-top-color:#7A8450}
+.card h4{font:700 1rem var(--head);margin:1.1rem 0 .4rem;color:var(--orange)}
+.card ul{margin:0;padding-left:1.1rem;font-size:1.02rem;line-height:1.5}
+.card li{margin-bottom:.35rem}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin:1.5rem 0}
+.stats b{display:block;font:800 2.8rem var(--head);color:var(--orange)}
+.stats span{color:var(--muted);font-size:1rem}
+.partners{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+.gifts{list-style:none;padding:0;margin:1.5rem 0;display:grid;gap:.9rem}
+.gifts li{display:flex;justify-content:space-between;gap:1.2rem;align-items:baseline;border-bottom:1px solid rgba(243,236,221,.25);padding-bottom:.8rem}
+.gifts b{font:800 1.5rem var(--head);color:var(--amber);white-space:nowrap}
+.gifts small{display:block;color:#E4E0CC;font-size:.95rem}
+.donate{background:var(--surface);color:var(--ink);border:2px solid var(--amber);border-radius:14px;padding:2rem;margin-top:2rem}
+.stories{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.5rem}
+footer{background:#3F5240;color:#E4E0CC;padding:2.5rem 0;font-size:1rem}
+@media(max-width:820px){.two,.issues,.partners,.stories{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}nav a{display:none}.hero{padding-top:7rem}}
+.band{padding:4.5rem 0}.band.alt{background:var(--surface)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:center}
+.flip .media{order:-1}
+.media .ph{aspect-ratio:4/3;min-height:0;border-radius:14px}
+.done{font:700 .9rem var(--head);color:var(--orange);margin:1.4rem 0 .5rem}
+.ticks{list-style:none;padding:0;margin:0}
+.ticks li{position:relative;padding-left:1.6rem;margin-bottom:.6rem;font-size:1.05rem;line-height:1.45}
+.ticks li::before{content:"";position:absolute;left:0;top:.5em;width:.7rem;height:.7rem;border-radius:50%;background:var(--amber)}
+@media(max-width:820px){.split{grid-template-columns:1fr;gap:1.5rem}.flip .media{order:0}}
+.hero.photo{--herophoto:url(assets/img/hero-home.jpg);min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;padding:0;background:linear-gradient(180deg,rgba(38,52,36,.78) 0%,rgba(38,52,36,.45) 38%,rgba(38,52,36,0) 62%,rgba(38,52,36,.35) 100%),var(--herophoto) 46% 62%/cover no-repeat}
+.hero.photo .herotext{padding-top:8rem}
+.hero.photo .hill{margin-top:0;height:90px}
+.hero.photo h1{text-shadow:0 2px 24px rgba(0,0,0,.35)}
+.media video{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px;display:block}
+@media(max-width:820px){.hero.photo{background-position:44% 62%}.hero.photo .herotext{padding-top:6.5rem}}
+.hero.photo .herotext{max-width:1040px;margin:0 auto;width:100%;padding:7rem 1.25rem 0;flex:1;display:flex;flex-direction:column}
+.hero.photo h1{max-width:none;font-size:clamp(2.4rem,5.6vw,5rem)}
+.hero.photo .sub{max-width:28rem}
+@media(max-width:820px){.hero.photo{background-image:linear-gradient(180deg,rgba(38,52,36,.78) 0%,rgba(38,52,36,.4) 34%,rgba(38,52,36,0) 55%,rgba(38,52,36,.55) 100%),var(--herophoto)}.hero.photo .herotext{padding-top:6.5rem}.hero.photo .sub{margin-top:auto;padding-bottom:1rem}}
+.photo{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px;display:block}
+.story{margin:0}.sphoto{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:14px;display:block}
+.story figcaption{margin-top:.6rem;font-size:.9rem}
+.bigphoto{margin:0;height:100svh;min-height:420px;background:var(--surface)}
+.bigphoto img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;display:block}
+.ahead{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;margin-top:1.5rem}
+.ahead>div{border-top:4px solid var(--amber);padding-top:1rem}.ahead>div:nth-child(2){border-color:var(--orange)}.ahead>div:nth-child(3){border-color:var(--green)}
+.ahead h3{margin-bottom:.4em}.ahead .lk a{font:700 .95rem var(--head);margin-right:1.1rem;color:var(--orange)}
+a.mail,a.ext{color:var(--orange);font-weight:600}
+.donate{background:rgba(246,241,231,.1);color:#F6F1E7}.donate p{color:#F6F1E7}
+@media(max-width:820px){.ahead{grid-template-columns:1fr}}
+.story figcaption.quote{font:italic 400 1.1rem/1.45 var(--body);color:var(--ink);margin-top:.9rem}.story figcaption.quote span{display:block;font:700 .95rem var(--head);font-style:normal;color:var(--orange);margin-top:.5rem}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap"><span>Saliona Sunrise</span><span><a href="#why">The need</a><a href="#work">Our work</a><a href="#impact">Impact</a><a href="#stories">Stories</a><a href="#give">Give</a><a href="#contact">Contact</a></span></div></nav>
+
+<header class="hero photo" role="img" aria-label="Girls and women playing with a ball under a large tree at sunset in a Malawian village">
+  <div class="wrap herotext">
+    <h1>Empowering<br>women and girls<br>in Malawi</h1>
+    <div class="sub"><p>Help girls in Malawi stay in school and empower women to take charge of their livelihoods.</p>
+    <div class="actions"><a class="btn" href="#give">Support the work</a><a class="btn ghost" href="#impact">See our impact</a></div></div>
+  </div>
+  <svg class="hill" viewBox="0 0 1200 110" preserveAspectRatio="none" aria-hidden="true"><path d="M0 110V70C220 20 420 20 640 55S1020 90 1200 40V110Z" fill="currentColor"/></svg>
+</header>
+
+<section id="why">
+  <div class="wrap two">
+    <div>
+      <h2>A period should never decide whether a girl goes to school.</h2>
+      <p>In rural Malawi, many girls manage their periods with worn cloth, because most women can’t afford store-bought disposable pads. They miss lessons every month, and some drop out for good.</p>
+      <p>It’s all connected: no pads, no soap, no private place to wash, and a girl falls behind, leaves school and is stuck in the cycle of poverty. That’s why we work on all of it together.</p>
+    </div>
+    <img class="photo" src="assets/img/a-classroom-at-saliona-primary-school.jpg" alt="A classroom at Saliona Primary School with a blackboard and wooden desks" loading="lazy">
+  </div>
+</section>
+
+<section id="work" class="band" style="padding-bottom:2rem"><div class="wrap">
+<h2>Built with the community, not for it</h2>
+<p>Our work began with a focus group in Gwireni Village, where women and girls told us what mattered most: health supplies and education, access to period pads, school fees, clean water. We designed everything around their answers, together with our local lead who is a teacher and seamstress from Malawi, and our implementing partner, NGO Umunthu Plus.</p>
+</div></section>
+<section id="health" class="band alt"><div class="wrap split">
+<div><h3 style="font-size:clamp(1.6rem,3.4vw,2.2rem)">Girls’ menstrual health and rights</h3><p>Girls who can’t manage their periods miss school, and the ones who miss the most are the ones who drop out. A kit and open conversations keep them in class.</p><div class="done">What we’ve done</div><ul class="ticks"><li>We gave <b>75 girls</b> (grades 5 to 8) a period kit with reusable pads, underwear, soap, pain relief, and a bucket to wash, dry and store the pads</li><li>We held 1 health session with the local Health and Sanitation Assistant, with 2 more planned</li><li>We organised a counselling workshop for 8th grade girls, led by Umunthu Plus</li></ul><p style="margin-top:1.4rem"><a class="btn" href="girls/#health">Read more</a></p></div>
+<div class="media"><img class="photo" src="assets/img/girls-at-the-school-holding-their.jpg" alt="Girls at the school holding their pink period kit buckets" loading="lazy"></div></div></section>
+<section id="wash" class="band flip"><div class="wrap split">
+<div><h3 style="font-size:clamp(1.6rem,3.4vw,2.2rem)">A place to wash and dry</h3><p>The school’s students and teachers share a single water well, and buying soap depends on the harvest for a lot of families. Without somewhere private to wash, girls may choose to stay home. Most of the toilets have no doors that lock, and 8th grade girls sometimes stay at school for a few weeks during exam season, so a private place to shower and change matters.</p><div class="done">What we’ve done</div><ul class="ticks"><li>We built a changing room with 2 separate bathing areas, where girls can shower and change their pads or clothes in private, and we intend to add a secluded drying space behind it</li><li>We donated 400+ bars of laundry soap to all girls at the school</li><li>We gave the school handwashing buckets and a year’s supply of liquid soap for all students to use</li></ul><p style="margin-top:1.4rem"><a class="btn" href="girls/#wash">Read more</a></p></div>
+<div class="media"><img class="photo" src="assets/img/the-new-brick-changing-room-at.jpg" alt="The new brick changing room at the school, with its door leaning against the wall" loading="lazy"></div></div></section>
+<section id="dance" class="band alt"><div class="wrap split">
+<div><h3 style="font-size:clamp(1.6rem,3.4vw,2.2rem)">Dance for confidence and attendance</h3><p>When school is also a place to play, laugh, and be creative, girls come. Dance gives them confidence and a reason to show up.</p><div class="done">What we’ve done</div><ul class="ticks"><li>Our founder Sara first led weekly Friday dance classes after school for 35 girls, and a teacher from the school now continues them</li><li>We donated a big speaker for dance classes and any other school event</li></ul><p style="margin-top:1.4rem"><a class="btn" href="girls/#dance">Read more</a></p></div>
+<div class="media"><video muted loop playsinline autoplay preload="metadata" poster="assets/img/poster-dance-feet.jpg" aria-label="Girls dancing barefoot, feet and skirts only"><source src="assets/video/video-dance-feet.mp4" type="video/mp4"></video></div></div></section>
+<section id="training" class="band flip"><div class="wrap split">
+<div><h3 style="font-size:clamp(1.6rem,3.4vw,2.2rem)">Vocational training for women</h3><p>Women told us they want to earn their own income. Sewing reusable pads gives girls a lasting supply and women a skill that can become a livelihood.</p><div class="done">What we’ve done</div><ul class="ticks"><li>We trained <b>26 women</b> in sewing, with 4 lessons a week for 10 months</li><li>We provided 2 sewing machines and all the materials</li><li>We supported the women in forming a tailoring club with its own elected leaders</li><li>We organised a first business management workshop, led by Umunthu Plus, with the second planned by the end of 2026 and 3 more days to fund to complete the course</li></ul><p style="margin-top:1.4rem"><a class="btn" href="women/">Read more about the tailoring group</a></p></div>
+<div class="media"><img class="photo" src="assets/img/two-women-at-a-sewing-machine.jpg" alt="Two women at a sewing machine during a sewing lesson" loading="lazy"></div></div></section>
+
+<section id="impact">
+  <div class="wrap">
+    <h2>What has happened so far</h2>
+    <p>Saliona Primary School welcomes about 600 students in 8 classes, with only 8 teachers and support staff. We also fixed the electricity grid connection for the 7th and 8th grade classrooms, helping students study for end of school exams, which serve as placement exams for secondary school.</p>
+    <div class="stats">
+      <div><b>75</b><span>girls received pad kits</span></div>
+      <div><b>26</b><span>women trained in sewing</span></div>
+      <div><b>80</b><span>reusable pads made so far</span></div>
+      <div><b>35</b><span>girls attending weekly dance classes</span></div>
+    </div>
+    <div class="partners">
+      <div><h3>Umunthu Plus</h3><p>Our implementing partner. They’ve run the counselling session for 8th grade girls at Saliona School and the business and financial literacy training for women in Gwireni village, TA Mwadzama, Nkhotakota district.</p><p><a class="ext" href="https://www.umunthuplus.org/" target="_blank" rel="noopener">Learn more about Umunthu Plus</a></p></div>
+      <div><h3>Nora Pads and Grace Pads</h3><p>Nora Pads donated 50 kits, and we bought 25 more from Grace Pads, so every menstruating girl at the school is covered. But more girls will start their periods each year, so the work isn’t finished.</p><p>Learn more about <a class="ext" href="https://noraperiodcare.com/" target="_blank" rel="noopener">Nora Pads</a> and <a class="ext" href="https://www.gracepads.com/" target="_blank" rel="noopener">Grace Pads</a></p></div>
+    </div>
+  </div>
+</section>
+
+<section id="stories" class="alt">
+  <div class="wrap">
+    <h2>Success stories</h2>
+    
+    <div class="stories"><figure class="story"><img class="sphoto" src="assets/img/story-1.jpg" alt="Portrait of a smiling woman from the community" loading="lazy"><figcaption class="quote">“I am grateful for this opportunity of learning how to sew on a machine. We learned how to make pads and dresses and this will help many of our families. May God bless you.”<span>Rhoda</span></figcaption></figure><figure class="story"><img class="sphoto" src="assets/img/story-2.jpg" alt="Portrait of a smiling woman from the community" loading="lazy"><figcaption class="quote">“The business training was eye opening. Now we know how to approach customers and make a business strategy.”<span>Mayamiko</span></figcaption></figure><figure class="story"><img class="sphoto" src="assets/img/story-3.jpg" alt="Portrait of a smiling woman in a green top, standing outdoors" loading="lazy"><figcaption class="quote">“Previously we weren’t aware of this, and now I feel like I can use these skills to make my business.”<span>Patricia</span></figcaption></figure></div>
+  </div>
+</section>
+
+<section id="ahead"><div class="wrap"><h2>Where we’re heading</h2><p>There is more to do. With your help, we hope to build on what has already started.</p>
+<div class="ahead">
+<div><h3>More pad kits</h3><p>More girls reach the age of their first period every year. We hope to give each of them a reusable kit.</p><div class="lk"><a href="girls/#next">Read more</a><a href="#gift-kit">Give</a></div></div>
+<div><h3>Girls in secondary school</h3><p>Secondary schools are far from home, and boarding costs money. We hope to help girls keep learning after primary school.</p><div class="lk"><a href="girls/#next">Read more</a><a href="#gift-secondary">Give</a></div></div>
+<div><h3>Seed funding for women’s businesses</h3><p>Once their business plans are approved with Umunthu Plus, we hope to support the women with small seed grants.</p><div class="lk"><a href="women/#next">Read more</a><a href="#gift-seed">Give</a></div></div>
+</div></div></section>
+
+<figure class="bigphoto"><img src="assets/img/four-women-and-girls-leaning-over.jpg" alt="Four women and girls leaning over a table, learning to sew together" loading="lazy"></figure>
+
+<section id="give" class="dark">
+  <div class="wrap">
+    <h2>Help the sunrise continue</h2>
+    <p>The work isn’t done. New girls start their periods every year, and the women’s training still needs funding to finish. Here’s what a gift can do.</p>
+    <ul class="gifts">
+      <li id="gift-kit"><span>One basic period kit<small>4 pads, lasting up to 5 years</small></span><b>$5</b></li>
+      <li><span>One year of bathing soap for a girl</span><b>$18</b></li>
+      <li id="gift-secondary"><span>One year of secondary school for a girl<small>Boarding fees: schools are far from home and fees are abolished, but boarding isn’t</small></span><b>$45</b></li>
+      <li><span>A half-day counselling session for 35 girls<small>On reproductive health or empowerment</small></span><b>$102</b></li>
+      <li><span>A sewing machine for the women’s group</span><b>$150</b></li>
+      <li><span>A full-day workshop on business and finance<small>For all 26 women in the tailoring group</small></span><b>$155</b></li>
+      <li id="gift-seed"><span>A seed grant for one small business<small>Seed funding to help a woman start or grow her small business</small></span><b>$250</b></li>
+    </ul>
+    <div class="donate">
+      <h3>Make a donation</h3>
+      <p>Any amount helps. Donations are made through Every.org to Umunthu Plus, the NGO that manages the funds.</p>
+      <a class="btn" href="https://www.every.org/umunthu-plus/f/help-malawian-girls-stay" target="_blank" rel="noopener">Donate</a>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="alt"><div class="wrap"><h2>Get in touch</h2><p>Questions about giving or receipts, ideas for working together, or a request to remove a photo: write to us at <a class="mail" data-u="contact" data-d="salionasunrise.org">contact [at] salionasunrise.org</a>.</p></div></section>
+<footer><div class="wrap">Saliona Sunrise, Malawi. Founded by Sara O. Funds managed by Umunthu Plus. Images are shared with consent. Contact: <a class="mail" data-u="contact" data-d="salionasunrise.org" style="color:#fff">contact [at] salionasunrise.org</a></div></footer>
+
+<script>try{if(matchMedia("(prefers-reduced-motion: reduce)").matches){document.querySelectorAll("video").forEach(function(v){v.removeAttribute("autoplay");v.pause();v.controls=true})}}catch(e){}</script>
+<script>document.querySelectorAll("a.mail").forEach(function(a){var m=a.dataset.u+"@"+a.dataset.d;a.href="mailto:"+m;a.textContent=m})</script>
+</body>
+</html>
